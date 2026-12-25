@@ -1,16 +1,26 @@
-## Hi there 👋
+# Sup, I'm Neon630 🧪
 
-<!--
-**Neon630/Neon630** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher. I break things, then fix them.
 
-Here are some ideas to get you started:
+> Good morning, I'm a CS student. Into films. Refactoring my side projects. 🛠️ 🎯
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** `PHP` · `Kotlin & Android` · `Python & SQL` · `TypeScript & Next.js` · `Rust` · `C` · `Elixir`
+
+### About me
+
+- 🌱 Learning Mandarin and Turkish
+- 🔭 Currently building an open-source library
+- 📍 Based in Minneapolis USA
+
+### Off-screen
+
+- Loves philosophy
+- Happiest with a coffee and a blank page
+
+### Right now
+
+- 🧪 Exploring performance
+- 📚 Learning Julia and C++
+- 🔨 Building an open-source library
+
+_Have a good one!_
